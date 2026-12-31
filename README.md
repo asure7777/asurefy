@@ -3,21 +3,80 @@
 <p align="center">YouTube Music and SoundCloud in one light Windows player.<br>
 <a href="https://github.com/asure7777/asurefy/releases/latest/download/Asurefy.zip"><b>Download for Windows</b></a> · <a href="PRIVACY.md">Privacy</a> · <a href="#türkçe">Türkçe</a></p>
 
-![Home page](images/home.png)
+https://github.com/user-attachments/assets/4f6c82f3-7e21-4c21-a79d-37f888f46f1b
 
 Asurefy is a native program written in Rust. There is no built-in browser, so it stays light on memory and processor.
 
-## What it does
+![Home page](images/home.png)
 
-- **One library.** Search YouTube Music and SoundCloud together, and keep songs from both in the same playlists and queue. Local files and live radio work too.
-- **Bring your playlists.** Paste a Spotify, YouTube Music or SoundCloud playlist link. Spotify songs are matched and played from the other two; Asurefy does not play from Spotify itself.
-- **Sound modes.** Slowed, Slowed + Reverb, Nightcore, Lo-Fi, Sped Up, 8D audio, Bass Boost and an equalizer.
-- **Listen together.** Open a room, share the code, hear the same song at the same moment.
-- **Friends and profiles.** See what your friends are playing, if they allow it.
-- **Discover.** Weekly mixes and a daily radar of new songs, based on what you play.
-- **Themes.** Seven built in, or make your own with your own photo.
-- **And:** synced lyrics, mini player, sleep timer, song downloads, optional Discord status.
-- **Languages:** English, Turkish, German, Italian, Chinese, Japanese, Russian.
+## Everything it does
+
+**Music sources**
+- Search YouTube Music and SoundCloud together, with results as you type
+- Keep songs from both in the same playlists, likes and queue
+- Songs, artists, albums and playlists; paste a link to open it directly
+- Local files: mp3, m4a, flac, ogg, wav
+- Live radio stations from around the world, by country and genre, with favourites
+- No ads: only the audio stream is played
+- Skips talking and sponsor parts in music videos (SponsorBlock)
+
+**Playlists and library**
+- Import playlists from Spotify, YouTube Music, YouTube and SoundCloud by link
+- Bring in Spotify lists longer than 100 songs, and your Spotify likes, from the clipboard or a file. Spotify songs are matched and played from the other sources, not from Spotify itself
+- Liked songs with search, sorting and shuffle play
+- Your own playlists with cover pictures and suggestions that fit the list
+- Reorder songs and playlists by dragging
+- Undo for anything you remove
+- Follow artists; artist pages with popular songs, albums, dates and similar artists
+- Recently played
+
+**Discover**
+- New Song Radar, updated every day
+- Weekly Discovery, new every Monday
+- Weekly mixes based on the artists you listen to
+- Song and artist radio, and similar songs when a list ends
+
+**Sound**
+- Slowed, Slowed + Reverb, Nightcore, Lo-Fi and Sped Up
+- 8D audio, for headphones
+- Bass Boost and a 10-band equalizer
+- Even loudness between songs
+- Choose the audio output
+- Gapless playback, with the next songs prepared in advance
+- Sleep timer that fades the music out
+
+**Lyrics and downloads**
+- Synced lyrics that follow the song
+- Download one song or all your liked songs, with name, album and cover inside the file
+
+**Friends**
+- Listen together: open a room, share the code, hear the same song at the same moment (up to 20 people)
+- Add friends by username, invite link or from a room
+- See what friends are playing, listen to the same song or join their room
+- A profile with your picture, banner, playlists and top artists of the month
+- Hide that you are online, or only what you are listening to
+- Remove or block people
+
+**Look**
+- Seven themes: Graphite, Night, Ocean, Forest, Sunset, Purple Night, Silver
+- Make your own themes, with your own background photo
+- Colours that follow the cover of the song, or a locked theme
+
+**Window and control**
+- Mini player that stays on top
+- Full screen
+- Keeps playing in the tray, can start with Windows
+- Continues from the same song and second when you reopen it
+- Keyboard shortcuts and media keys (press `?` for the list)
+- Discord status with the song and cover, can be hidden
+
+**Account**
+- Sign in with an email code or Discord, no password
+- Likes, playlists, follows and themes are the same on every computer you use
+- Sign out or delete your account at any time
+- Updates itself, and accepts only signed versions
+
+**Languages:** English, Turkish, German, Italian, Chinese, Japanese, Russian
 
 | | |
 |---|---|
@@ -58,6 +117,19 @@ Asurefy is an independent project. It is not made, approved or supported by YouT
 ## Türkçe
 
 Asurefy, YouTube Music ve SoundCloud'u tek pencerede toplayan hafif bir Windows müzik çalardır. Rust ile yazıldı, içinde tarayıcı yoktur.
+
+**Özellikler**
+
+- **Kaynaklar:** YouTube Music ve SoundCloud'da birlikte arama, yerel dosyalar, canlı radyo. Reklam yok, konuşma ve sponsor bölümleri atlanır.
+- **Kitaplık:** Beğeniler, kapaklı çalma listeleri, sürükleyerek sıralama, silineni geri alma, sanatçı takibi. Spotify, YouTube Music ve SoundCloud listelerini aktarma.
+- **Keşif:** Her gün yenilenen Yeni Şarkı Radarı, her pazartesi Haftalık Keşif, haftalık sanatçı mixleri, şarkı ve sanatçı radyosu.
+- **Ses:** Slowed, Slowed + Reverb, Nightcore, Lo-Fi, Sped Up, 8D ses, Bass Boost, 10 bantlı ekolayzer, eşit ses düzeyi, ses çıkışı seçimi, uyku zamanlayıcısı.
+- **Sözler ve indirme:** Şarkıyla birlikte ilerleyen sözler; tek şarkıyı ya da bütün beğenileri indirme.
+- **Arkadaşlar:** 20 kişiye kadar beraber dinleme, arkadaşların ne dinlediğini görme, davet bağlantısı, profil sayfası, gizlilik ayarları.
+- **Görünüm:** Yedi hazır tema, kendi fotoğrafınla kendi teman, kapağa göre değişen renkler.
+- **Pencere:** Mini oynatıcı, tam ekran, saat yanında çalmaya devam etme, Windows ile açılma, kaldığın yerden sürme, klavye kısayolları, Discord durumu.
+- **Hesap:** Mail kodu ya da Discord ile giriş, her bilgisayarda aynı kitaplık, imzalı otomatik güncelleme.
+- **Diller:** Türkçe, İngilizce, Almanca, İtalyanca, Çince, Japonca, Rusça.
 
 **Kurulum**
 

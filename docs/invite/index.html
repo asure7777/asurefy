@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src asurefy:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Asurefy friend invite">
+<meta property="og:description" content="Open the link to add your friend and listen to music together.">
+<meta property="og:image" content="https://asure7777.github.io/asurefy/invite/logo.png">
+<link rel="icon" href="logo.png">
+<title>Asurefy</title>
+<style>
+* { box-sizing: border-box; margin: 0 }
+body { min-height: 100vh; display: grid; place-items: center; padding: 24px; color: #f2effa; font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(60% 60% at 18% 5%, #4a2f9a88, transparent), radial-gradient(60% 60% at 95% 95%, #7a266688, transparent), #0e0b1a }
+main { width: 100%; max-width: 420px; padding: 36px 28px; text-align: center; background: #0b0814cc; border: 1px solid #ffffff14; border-radius: 20px }
+img { display: block; margin: 0 auto 18px }
+h1 { font-size: 22px; line-height: 1.3; font-weight: 600; margin-bottom: 8px; overflow-wrap: anywhere }
+p { color: #b8b1c9; font-size: 14.5px }
+a { display: block; margin-top: 22px; padding: 13px; border-radius: 12px; background: #b9a7ff; color: #17102b; font-weight: 600; text-decoration: none }
+a:hover { background: #cabcff }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+a.second { margin: 10px 0 18px; background: #ffffff14; color: #f2effa }
+a.second:hover { background: #ffffff22 }
+[hidden] { display: none }
+</style>
+</head>
+<body>
+<main>
+  <img src="logo.png" width="80" height="80" alt="">
+  <h1 id="title"></h1>
+  <p id="about"></p>
+  <a id="open" hidden></a>
+  <a id="get" class="second" href="https://github.com/asure7777/asurefy/releases/latest/download/Asurefy.zip"></a>
+  <p id="help"></p>
+</main>
+<script>
+const TEXT = {
+  tr: ["{} seni Asurefy'ye çağırıyor", "Arkadaş olunca ne dinlediğinizi birbirinize gösterir, aynı şarkıyı aynı anda dinlersiniz.", "Asurefy'de aç", "Asurefy'yi indir (Windows)", "Yeni kurduysan programı bir kez aç, giriş yap, sonra bu sayfada \"Asurefy'de aç\"a bas.", "Bu davet bağlantısı eksik ya da bozuk", "Arkadaşından bağlantıyı yeniden göndermesini iste."],
+  en: ["{} is inviting you to Asurefy", "As friends you see what each other is playing and listen to the same song together.", "Open in Asurefy", "Download Asurefy (Windows)", "Just installed it? Open the program once, sign in, then press \"Open in Asurefy\" here.", "This invite link is incomplete or broken", "Ask your friend to send the link again."],
+  de: ["{} lädt dich zu Asurefy ein", "Als Freunde seht ihr, was der andere hört, und hört denselben Song gleichzeitig.", "In Asurefy öffnen", "Asurefy herunterladen (Windows)", "Gerade installiert? Öffne das Programm einmal, melde dich an und klicke dann hier auf „In Asurefy öffnen“.", "Dieser Einladungslink ist unvollständig oder defekt", "Bitte deinen Freund, den Link noch einmal zu schicken."],
+  it: ["{} ti invita su Asurefy", "Da amici vedete cosa ascolta l'altro e ascoltate lo stesso brano insieme.", "Apri in Asurefy", "Scarica Asurefy (Windows)", "L'hai appena installato? Apri il programma una volta, accedi, poi premi qui \"Apri in Asurefy\".", "Questo link di invito è incompleto o non valido", "Chiedi al tuo amico di inviarti di nuovo il link."],
+  zh: ["{} 邀请你使用 Asurefy", "成为好友后，可以看到彼此在听什么，并同步收听同一首歌。", "在 Asurefy 中打开", "下载 Asurefy（Windows）", "刚刚安装？请先打开程序并登录，然后在此页面点击“在 Asurefy 中打开”。", "此邀请链接不完整或已损坏", "请让好友重新发送链接。"],
+  ja: ["{} さんが Asurefy に招待しています", "フレンドになると、お互いの再生中の曲が見え、同じ曲を同時に聴けます。", "Asurefy で開く", "Asurefy をダウンロード（Windows）", "インストールしたばかりの場合は、一度アプリを開いてログインしてから、このページの「Asurefy で開く」を押してください。", "この招待リンクは不完全か壊れています", "フレンドにリンクをもう一度送ってもらってください。"],
+  ru: ["{} приглашает вас в Asurefy", "Друзья видят, что слушает каждый, и слушают одну песню вместе.", "Открыть в Asurefy", "Скачать Asurefy (Windows)", "Только что установили? Откройте программу один раз, войдите и нажмите здесь «Открыть в Asurefy».", "Ссылка-приглашение неполная или повреждена", "Попросите друга отправить ссылку ещё раз."],
+};
+const code = (navigator.languages || [navigator.language]).map(l => l.slice(0, 2).toLowerCase()).find(l => TEXT[l]) || "en";
+const t = TEXT[code], $ = id => document.getElementById(id);
+document.documentElement.lang = code;
+function show(first) {
+  // The name is after the #, so it is never sent to the server. Only characters the program accepts are used.
+  const who = location.hash.slice(1).toLowerCase().replace(/\/+$/, ""), ok = /^[a-z0-9_.]{3,20}$/.test(who);
+  $("title").textContent = ok ? t[0].replace("{}", "@" + who) : t[5];
+  $("about").textContent = ok ? t[1] : t[6];
+  $("open").textContent = t[2];
+  $("get").textContent = t[3];
+  $("help").textContent = t[4];
+  $("open").hidden = $("help").hidden = !ok;
+  if (!ok) return;
+  $("open").href = "asurefy://add/" + who;
+  if (first && /Windows/.test(navigator.userAgent)) {
+    // If the program is installed the browser asks before opening it; if not, the page stays as it is.
+    const f = document.createElement("iframe");
+    f.hidden = true;
+    f.src = $("open").href;
+    document.body.append(f);
+  }
+}
+show(true);
+addEventListener("hashchange", () => show(true));
+</script>
+</body>
+</html>

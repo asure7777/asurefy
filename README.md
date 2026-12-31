@@ -1,9 +1,9 @@
-<p align="center"><img src="docs/davet/logo.png" width="96" alt=""></p>
+<p align="center"><img src="docs/invite/logo.png" width="96" alt=""></p>
 <h1 align="center">Asurefy</h1>
 <p align="center">YouTube Music and SoundCloud in one light Windows player.<br>
 <a href="https://github.com/asure7777/asurefy/releases/latest/download/Asurefy.zip"><b>Download for Windows</b></a> · <a href="PRIVACY.md">Privacy</a> · <a href="#türkçe">Türkçe</a></p>
 
-https://github.com/user-attachments/assets/4f6c82f3-7e21-4c21-a79d-37f888f46f1b
+https://github.com/user-attachments/assets/c10ed0b9-0378-4319-9531-42dd76dd53f7
 
 Asurefy is a native program written in Rust. There is no built-in browser, so it stays light on memory and processor.
 

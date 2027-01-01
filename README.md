@@ -47,7 +47,7 @@ Asurefy is a native program written in Rust. There is no built-in browser, so it
 
 **Lyrics and downloads**
 - Synced lyrics that follow the song
-- Download one song or all your liked songs, with name, album and cover inside the file
+- Download one song, a whole playlist or all your liked songs, with name, album and cover inside the file
 
 **Friends**
 - Listen together: open a room, share the code, hear the same song at the same moment (up to 20 people)
@@ -87,7 +87,7 @@ Asurefy is a native program written in Rust. There is no built-in browser, so it
 
 1. Download [Asurefy.zip](https://github.com/asure7777/asurefy/releases/latest/download/Asurefy.zip).
 2. Right-click it, choose **Extract All**, and pick a folder you will keep. Do not run it from inside the zip.
-3. Open `asurefy.exe`. Keep `yt-dlp.exe` next to it; YouTube songs need it.
+3. Open `Asurefy.exe`. Keep `yt-dlp.exe` next to it; YouTube songs need it.
 4. Sign in with your email (you get a code, there is no password) or with Discord.
 
 Needs 64-bit Windows 10 or 11.
@@ -124,7 +124,7 @@ Asurefy, YouTube Music ve SoundCloud'u tek pencerede toplayan hafif bir Windows 
 - **Kitaplık:** Beğeniler, kapaklı çalma listeleri, sürükleyerek sıralama, silineni geri alma, sanatçı takibi. Spotify, YouTube Music ve SoundCloud listelerini aktarma.
 - **Keşif:** Her gün yenilenen Yeni Şarkı Radarı, her pazartesi Haftalık Keşif, haftalık sanatçı mixleri, şarkı ve sanatçı radyosu.
 - **Ses:** Slowed, Slowed + Reverb, Nightcore, Lo-Fi, Sped Up, 8D ses, Bass Boost, 10 bantlı ekolayzer, eşit ses düzeyi, ses çıkışı seçimi, uyku zamanlayıcısı.
-- **Sözler ve indirme:** Şarkıyla birlikte ilerleyen sözler; tek şarkıyı ya da bütün beğenileri indirme.
+- **Sözler ve indirme:** Şarkıyla birlikte ilerleyen sözler; tek şarkıyı, çalma listesinin tamamını ya da bütün beğenileri indirme.
 - **Arkadaşlar:** 20 kişiye kadar beraber dinleme, arkadaşların ne dinlediğini görme, davet bağlantısı, profil sayfası, gizlilik ayarları.
 - **Görünüm:** Yedi hazır tema, kendi fotoğrafınla kendi teman, kapağa göre değişen renkler.
 - **Pencere:** Mini oynatıcı, tam ekran, saat yanında çalmaya devam etme, Windows ile açılma, kaldığın yerden sürme, klavye kısayolları, Discord durumu.
@@ -135,7 +135,7 @@ Asurefy, YouTube Music ve SoundCloud'u tek pencerede toplayan hafif bir Windows 
 
 1. [Asurefy.zip](https://github.com/asure7777/asurefy/releases/latest/download/Asurefy.zip) dosyasını indir.
 2. Sağ tıkla, **Tümünü ayıkla** de, kalıcı bir klasör seç. Zip'in içinden açma.
-3. `asurefy.exe` dosyasını aç. `yt-dlp.exe` yanında kalmalı, YouTube şarkıları onunla çalar.
+3. `Asurefy.exe` dosyasını aç. `yt-dlp.exe` yanında kalmalı, YouTube şarkıları onunla çalar.
 4. Mail adresinle (şifre yok, kod gelir) ya da Discord ile giriş yap. Dili giriş ekranının altından seçebilirsin.
 
 **"Windows bilgisayarınızı korudu" yazısı:** Program ücretli bir Microsoft sertifikası taşımadığı için çıkar. Dosyayı bu sayfadan indirdiysen **Ek bilgi**, sonra **Yine de çalıştır** de. Başka yerden geldiyse sil ve buradan indir.
